@@ -1,0 +1,71 @@
+{
+  "metric_unit": "three-second windows",
+  "selection": "maximum validation glass F1",
+  "selected_threshold": 0.3902547359466553,
+  "validation": {
+    "threshold": 0.3902547359466553,
+    "precision": 0.625,
+    "recall": 0.8333333333333334,
+    "f1": 0.7142857142857143,
+    "accuracy": 0.9757575757575757,
+    "balanced_accuracy": 0.9072327044025157,
+    "true_negative": 156,
+    "false_positive": 3,
+    "false_negative": 1,
+    "true_positive": 5
+  },
+  "validation_at_0_5": {
+    "threshold": 0.5,
+    "precision": 0.5,
+    "recall": 0.5,
+    "f1": 0.5,
+    "accuracy": 0.9636363636363636,
+    "balanced_accuracy": 0.7405660377358491,
+    "true_negative": 156,
+    "false_positive": 3,
+    "false_negative": 3,
+    "true_positive": 3
+  },
+  "validation_events": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "f1": 0.8888888888888888,
+    "true_positive": 4,
+    "false_positive": 1,
+    "false_negative": 0,
+    "metric": "merged positive-window episodes matched by any interval overlap; not DCASE scoring"
+  },
+  "test_events": {
+    "precision": 0.1903485254691689,
+    "recall": 0.7319587628865979,
+    "f1": 0.3021276595744681,
+    "true_positive": 71,
+    "false_positive": 302,
+    "false_negative": 26,
+    "metric": "merged positive-window episodes matched by any interval overlap; not DCASE scoring"
+  },
+  "test": {
+    "threshold": 0.3902547359466553,
+    "precision": 0.12859560067681894,
+    "recall": 0.6608695652173913,
+    "f1": 0.21529745042492918,
+    "accuracy": 0.888080808080808,
+    "balanced_accuracy": 0.7771772851940111,
+    "true_negative": 4320,
+    "false_positive": 515,
+    "false_negative": 39,
+    "true_positive": 76
+  },
+  "test_at_0_5": {
+    "threshold": 0.5,
+    "precision": 0.14666666666666667,
+    "recall": 0.5739130434782609,
+    "f1": 0.2336283185840708,
+    "accuracy": 0.9125252525252525,
+    "balanced_accuracy": 0.7472460770648801,
+    "true_negative": 4451,
+    "false_positive": 384,
+    "false_negative": 49,
+    "true_positive": 66
+  }
+}

@@ -2,3 +2,5 @@ dataset/
 email_config.py
 __pycache__/
 reports/
+glass_breaking/
+normal/

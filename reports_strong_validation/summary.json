@@ -1,0 +1,107 @@
+{
+  "metric_unit": "three-second windows",
+  "selection": "maximum validation glass F1",
+  "selected_threshold": 0.6804549098014832,
+  "validation": {
+    "threshold": 0.6804549098014832,
+    "precision": 0.4444444444444444,
+    "recall": 0.5555555555555556,
+    "f1": 0.49382716049382713,
+    "accuracy": 0.9539842873176206,
+    "balanced_accuracy": 0.763157894736842,
+    "true_negative": 830,
+    "false_positive": 25,
+    "false_negative": 16,
+    "true_positive": 20
+  },
+  "validation_at_0_5": {
+    "threshold": 0.5,
+    "precision": 0.3116883116883117,
+    "recall": 0.6666666666666666,
+    "f1": 0.4247787610619469,
+    "accuracy": 0.9270482603815937,
+    "balanced_accuracy": 0.8023391812865497,
+    "true_negative": 802,
+    "false_positive": 53,
+    "false_negative": 12,
+    "true_positive": 24
+  },
+  "split_coverage": {
+    "policy": {
+      "min_glass_recordings": 20,
+      "min_glass_events": 10,
+      "min_glass_sources": 5,
+      "min_background_sources": 5,
+      "min_non_glass_recordings": 20
+    },
+    "available_devtrain": {
+      "recordings": 470,
+      "glass_recordings": 143,
+      "non_glass_recordings": 327,
+      "glass_events": 69,
+      "glass_sources": 35,
+      "background_sources": 127
+    },
+    "criteria_apply_to": "both training and validation",
+    "status": "accepted",
+    "train": {
+      "recordings": 315,
+      "glass_recordings": 66,
+      "non_glass_recordings": 249,
+      "glass_events": 35,
+      "glass_sources": 28,
+      "background_sources": 96
+    },
+    "validation": {
+      "recordings": 81,
+      "glass_recordings": 24,
+      "non_glass_recordings": 57,
+      "glass_events": 17,
+      "glass_sources": 7,
+      "background_sources": 26
+    },
+    "excluded_recordings": 74
+  },
+  "validation_events": {
+    "precision": 0.47368421052631576,
+    "recall": 0.75,
+    "f1": 0.5806451612903226,
+    "true_positive": 18,
+    "false_positive": 20,
+    "false_negative": 6,
+    "metric": "merged positive-window episodes matched by any interval overlap; not DCASE scoring"
+  },
+  "test_events": {
+    "precision": 0.18695652173913044,
+    "recall": 0.44329896907216493,
+    "f1": 0.26299694189602446,
+    "true_positive": 43,
+    "false_positive": 187,
+    "false_negative": 54,
+    "metric": "merged positive-window episodes matched by any interval overlap; not DCASE scoring"
+  },
+  "test": {
+    "threshold": 0.6804549098014832,
+    "precision": 0.11827956989247312,
+    "recall": 0.3826086956521739,
+    "f1": 0.1806981519507187,
+    "accuracy": 0.9193939393939394,
+    "balanced_accuracy": 0.6573850096668316,
+    "true_negative": 4507,
+    "false_positive": 328,
+    "false_negative": 71,
+    "true_positive": 44
+  },
+  "test_at_0_5": {
+    "threshold": 0.5,
+    "precision": 0.0978441127694859,
+    "recall": 0.5130434782608696,
+    "f1": 0.16434540389972144,
+    "accuracy": 0.8787878787878788,
+    "balanced_accuracy": 0.7002652758419137,
+    "true_negative": 4291,
+    "false_positive": 544,
+    "false_negative": 56,
+    "true_positive": 59
+  }
+}

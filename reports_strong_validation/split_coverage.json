@@ -1,0 +1,36 @@
+{
+  "policy": {
+    "min_glass_recordings": 20,
+    "min_glass_events": 10,
+    "min_glass_sources": 5,
+    "min_background_sources": 5,
+    "min_non_glass_recordings": 20
+  },
+  "available_devtrain": {
+    "recordings": 470,
+    "glass_recordings": 143,
+    "non_glass_recordings": 327,
+    "glass_events": 69,
+    "glass_sources": 35,
+    "background_sources": 127
+  },
+  "criteria_apply_to": "both training and validation",
+  "status": "accepted",
+  "train": {
+    "recordings": 315,
+    "glass_recordings": 66,
+    "non_glass_recordings": 249,
+    "glass_events": 35,
+    "glass_sources": 28,
+    "background_sources": 96
+  },
+  "validation": {
+    "recordings": 81,
+    "glass_recordings": 24,
+    "non_glass_recordings": 57,
+    "glass_events": 17,
+    "glass_sources": 7,
+    "background_sources": 26
+  },
+  "excluded_recordings": 74
+}
